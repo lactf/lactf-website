@@ -33,6 +33,13 @@ const data = {
       image: hexrays,
       blurb:
         "IDA is the leading tool for binary analysis, trusted by top cybersecurity teams for reverse engineering and malware defense. Simplify complex binaries and boost your security processes with its advanced analysis features.",
+    },
+    {
+      name: "Vector 35 - Binary Ninja",
+      url: "https://binary.ninja/",
+      image: binaryNinja,
+      blurb:
+      "Binary Ninja is a powerful reverse engineering platform with native APIs for the languages you use, program analysis techniques that make finding vulnerabilities easier, and a stack of ILs that not only make scripting easier but also make moving between architectures for manual analysis easier.",
     }
     // {
     //   name: "The Aerospace Corporation",
@@ -88,13 +95,6 @@ const data = {
       image: offsec,
       blurb:
         "OffSec is a global leader in cybersecurity education, built on a commitment to excellence, integrity, and growth. The OffSec User Generated Content Program is a space built for creators like you. Turn your ideas into real labs that thousands of learners worldwide will use to practice and grow their skills.",
-    },
-    {
-      name: "Vector 35 - Binary Ninja",
-      url: "https://binary.ninja/",
-      image: binaryNinja,
-      blurb:
-        "Binary Ninja is an interactive decompiler, disassembler, debugger, and binary analysis platform built by reverse engineers, for reverse engineers. Developed with a focus on delivering a high-quality API for automation and a clean and usable GUI, Binary Ninja is in active use by malware analysts, vulnerability researchers, and software developers worldwide.",
     },
     {
       name: "Black Hills Information Security",
