@@ -10,7 +10,8 @@ import verkada from "../public/images/verkada.png";
 import zellic from "../public/images/zellic.png";
 import offsec from "../public/images/offsec.png";
 import bhis from "../public/images/bhis.png";
-import hexrays from "../public/images/hex-rays.png"
+import hexrays from "../public/images/hex-rays.png";
+import doyensec from "../public/images/doyensec.png";
 import placeholder from "../public/images/placeholder.jpg";
 
 
@@ -26,6 +27,13 @@ const data = {
         image: infraFlag,
         blurb: "Infra sponsored by goo.gle/ctfsponsorship",
       },
+    },    
+    {
+      name: "Doyensec",
+      url: "https://doyensec.com/",
+      image: doyensec,
+      blurb:
+      "Doyensec is an independent security research and development company focused on vulnerability discovery and remediation. We work at the intersection of software development and offensive engineering to help companies craft secure code.",
     },
     {
       name: "Hex-Rays",
