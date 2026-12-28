@@ -36,6 +36,13 @@ const data = {
       "Doyensec is an independent security research and development company focused on vulnerability discovery and remediation. We work at the intersection of software development and offensive engineering to help companies craft secure code.",
     },
     {
+      name: "Amber by LatticeWork",
+      url: "https://www.myamberlife.com/",
+      image: latticework,
+      blurb:
+        "Store your data locally and access it from anywhere without subscription fees!",
+    },
+    {
       name: "Hex-Rays",
       url: "https://hex-rays.com/",
       image: hexrays,
@@ -89,13 +96,6 @@ const data = {
       image: trailofbits,
       blurb:
         "Trail of Bits helps secure the world's most targeted organizations and products. We combine high-end security research with a real-world attacker mentality to reduce risk and fortify code.",
-    },
-    {
-      name: "Amber by LatticeWork",
-      url: "https://www.myamberlife.com/",
-      image: latticework,
-      blurb:
-        "Store your data locally and access it from anywhere without subscription fees!",
     },
     {
       name: "OffSec",
