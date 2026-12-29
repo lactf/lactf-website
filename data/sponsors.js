@@ -37,7 +37,7 @@ const data = {
     },
     {
       name: "Amber by LatticeWork",
-      url: "https://www.myamberlife.com/",
+      url: "https://www.latticeworkinc.com/",
       image: latticework,
       blurb:
         "Store your data locally and access it from anywhere without subscription fees!",
