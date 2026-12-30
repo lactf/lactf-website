@@ -36,7 +36,7 @@ const data = {
       "Doyensec is an independent security research and development company focused on vulnerability discovery and remediation. We work at the intersection of software development and offensive engineering to help companies craft secure code.",
     },
     {
-      name: "Amber by LatticeWork",
+      name: "LatticeWork",
       url: "https://www.latticeworkinc.com/",
       image: latticework,
       blurb:
